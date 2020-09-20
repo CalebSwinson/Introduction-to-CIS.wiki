@@ -1,4 +1,4 @@
-Welcome to the Introduction-to-CIS wiki!
+
 https://github.com/CalebSwinson/Introduction-to-CIS/wiki/_new
 
 First Intro to CIS assignment
